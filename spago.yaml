@@ -1,10 +1,11 @@
 package:
   name: webb-map
   dependencies:
-    - foldable-traversable: ">=6.0.0 <7.0.0"
-    - maybe: ">=6.0.0 <7.0.0"
+    - control: ">=6.0.0 <7.0.0"
+    - ordered-collections: ">=3.2.0 <4.0.0"
     - prelude: ">=6.0.2 <7.0.0"
-    - webb-array
+    - tuples: ">=7.0.0 <8.0.0"
+    - webb-array: ">=0.0.1 <0.0.2"
   test:
     main: Test.Main
     dependencies:
@@ -26,9 +27,4 @@ workspace:
   extraPackages:
     spec-discovery: 8.2.0
     webb-test: 0.0.1
-    webb-refer: 0.0.3
-    webb-monad: 0.0.2
-    webb-stateful: 0.0.2
-    webb-random: 0.0.1
-    webb-mutex: 0.0.4
     webb-array: 0.0.1

@@ -6,15 +6,20 @@
         "core": {
           "dependencies": [
             {
-              "foldable-traversable": ">=6.0.0 <7.0.0"
+              "control": ">=6.0.0 <7.0.0"
             },
             {
-              "maybe": ">=6.0.0 <7.0.0"
+              "ordered-collections": ">=3.2.0 <4.0.0"
             },
             {
               "prelude": ">=6.0.2 <7.0.0"
             },
-            "webb-array"
+            {
+              "tuples": ">=7.0.0 <8.0.0"
+            },
+            {
+              "webb-array": ">=0.0.1 <0.0.2"
+            }
           ],
           "build_plan": [
             "arrays",
@@ -29,11 +34,15 @@
             "foldable-traversable",
             "functions",
             "functors",
+            "gen",
             "identity",
             "invariant",
+            "lazy",
+            "lists",
             "maybe",
             "newtype",
             "nonempty",
+            "ordered-collections",
             "orders",
             "partial",
             "prelude",
@@ -706,11 +715,6 @@
     "extra_packages": {
       "spec-discovery": "8.2.0",
       "webb-array": "0.0.1",
-      "webb-monad": "0.0.2",
-      "webb-mutex": "0.0.4",
-      "webb-random": "0.0.1",
-      "webb-refer": "0.0.3",
-      "webb-stateful": "0.0.2",
       "webb-test": "0.0.1"
     }
   },
