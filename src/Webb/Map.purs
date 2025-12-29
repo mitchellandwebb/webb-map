@@ -2,6 +2,7 @@ module Webb.Map
 ( module P
 , WMap
 , initOrUpdate, toArray, valuesArray, keysArray
+, fromArray
 )
 where
 
@@ -24,6 +25,9 @@ initOrUpdate k default f map = Map.alter alter k map
   
 toArray :: forall k v. WMap k v -> Array (Tuple k v)
 toArray = Map.toUnfoldable
+
+fromArray :: forall k v. Ord k => Array (Tuple k v) -> WMap k v
+fromArray = Map.fromFoldable
   
 valuesArray :: forall k v. WMap k v -> Array v
 valuesArray map = map # Map.values >>> Array.fromFoldable
